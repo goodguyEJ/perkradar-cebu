@@ -1,0 +1,1181 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-29T23:38:37.062165+00:00",
+  "deal_count": 35,
+  "issuers": [
+    {
+      "id": "bpi",
+      "name": "BPI"
+    },
+    {
+      "id": "bdo",
+      "name": "BDO"
+    },
+    {
+      "id": "metrobank",
+      "name": "Metrobank"
+    },
+    {
+      "id": "rcbc",
+      "name": "RCBC"
+    },
+    {
+      "id": "chinabank",
+      "name": "Chinabank"
+    },
+    {
+      "id": "eastwest",
+      "name": "EastWest"
+    },
+    {
+      "id": "unionbank",
+      "name": "UnionBank"
+    },
+    {
+      "id": "securitybank",
+      "name": "Security Bank"
+    },
+    {
+      "id": "hsbc",
+      "name": "HSBC"
+    },
+    {
+      "id": "pnb",
+      "name": "PNB"
+    },
+    {
+      "id": "aub",
+      "name": "AUB"
+    },
+    {
+      "id": "maybank",
+      "name": "Maybank"
+    },
+    {
+      "id": "maribank",
+      "name": "MariBank"
+    },
+    {
+      "id": "gcash",
+      "name": "GCash"
+    },
+    {
+      "id": "maya",
+      "name": "Maya"
+    },
+    {
+      "id": "shopee",
+      "name": "Shopee"
+    },
+    {
+      "id": "any",
+      "name": "No card needed"
+    },
+    {
+      "id": "other",
+      "name": "Other"
+    }
+  ],
+  "deals": [
+    {
+      "id": "f7981fb5725c",
+      "merchant": "GGives",
+      "headline": "Spend with GGives & get load vouchers",
+      "badge": "₱6,000 LOAD",
+      "category": "Tech",
+      "issuers": [
+        "gcash"
+      ],
+      "eligible_cards": "GGives eligible users",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "Min ₱1,500",
+      "catch_note": "Up to P6,000 worth of load",
+      "mechanics": [
+        "Select GGives as your payment option at checkout.",
+        "Reach the minimum spend requirement of P1,500.",
+        "Receive your load vouchers upon successful transaction."
+      ],
+      "expiry_date": "2026-12-31",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.gcash.com/promos",
+      "source_name": "GCash Promos",
+      "is_online": true
+    },
+    {
+      "id": "c46e0cedca79",
+      "merchant": "Daiso Japan",
+      "headline": "VYBE Daiso Japan QR Ph Promo",
+      "badge": "FREE ITEM",
+      "category": "Shopping",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "VYBE by BPI app",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu",
+        "Ayala Malls Central Bloc",
+        "SM City Cebu"
+      ],
+      "min_spend": "Min ₱800",
+      "catch_note": "Free umbrella while supplies last",
+      "mechanics": [
+        "Shop at Daiso Japan",
+        "Reach minimum spend of ₱800",
+        "Scan QR Ph using the VYBE app to pay"
+      ],
+      "expiry_date": "2027-01-15",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "53f6fdfb0263",
+      "merchant": "GCrypto",
+      "headline": "Win PHP 1M worth of USDsui on GCrypto",
+      "badge": "₱1M USDSUI",
+      "category": "Tech",
+      "issuers": [
+        "gcash"
+      ],
+      "eligible_cards": "GCash users with GCrypto",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Promo runs for a limited time",
+      "mechanics": [
+        "Open GCrypto through the GCash app.",
+        "Participate in the promo mechanics for USDsui.",
+        "Check entries directly inside the app."
+      ],
+      "expiry_date": "2027-01-15",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.gcash.com/promos",
+      "source_name": "GCash Promos",
+      "is_online": true
+    },
+    {
+      "id": "96eefbc4d361",
+      "merchant": "Landers",
+      "headline": "Earn up to ₱1,000 Landers Cashback",
+      "badge": "₱1,000 CASHBACK",
+      "category": "Groceries",
+      "issuers": [
+        "maya"
+      ],
+      "eligible_cards": "Landers Credit Card powered by Maya",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "New card activation required",
+      "mechanics": [
+        "Apply and get approved for the Landers Credit Card.",
+        "Activate your new card via the Maya app.",
+        "Earn up to ₱1,000 cashback upon meeting conditions."
+      ],
+      "expiry_date": "2027-01-15",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.maya.ph/deals",
+      "source_name": "Maya Deals",
+      "is_online": true
+    },
+    {
+      "id": "8ff41ef6db4c",
+      "merchant": "SM",
+      "headline": "Free Cash In at SM up to ₱15,000",
+      "badge": "FREE CASH IN",
+      "category": "Shopping",
+      "issuers": [
+        "maya"
+      ],
+      "eligible_cards": "Maya account / app",
+      "mall_hub": "SM City Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3116,
+      "longitude": 123.9182,
+      "branches": [
+        "SM City Cebu",
+        "SM Seaside City Cebu",
+        "SM J Mall"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid at participating SM counters",
+      "mechanics": [
+        "Open your Maya app and tap Cash In.",
+        "Select SM Store or SM Supermarket counters.",
+        "Present your barcode to the cashier to complete."
+      ],
+      "expiry_date": "2027-01-16",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.maya.ph/deals",
+      "source_name": "Maya Deals",
+      "is_online": false
+    },
+    {
+      "id": "d54ba991ce0f",
+      "merchant": "Ayala Cinemas",
+      "headline": "Watch Avengers: Doomsday for PHP 175",
+      "badge": "PHP 175",
+      "category": "Cinema",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI app via QR",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu",
+        "Ayala Malls Central Bloc"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Participating Ayala Cinemas only",
+      "mechanics": [
+        "Proceed to Ayala Cinemas ticket counter",
+        "Select Avengers: Doomsday screening",
+        "Pay via QR using the BPI app"
+      ],
+      "expiry_date": "2027-01-24",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "d0619c955fc7",
+      "merchant": "GCrypto",
+      "headline": "Hold USDsui and Earn 10% Interest P.A.",
+      "badge": "10% INTEREST",
+      "category": "Tech",
+      "issuers": [
+        "gcash"
+      ],
+      "eligible_cards": "GCash users with GCrypto",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Subject to GCrypto terms",
+      "mechanics": [
+        "Access GCrypto via your GCash app.",
+        "Hold eligible USDsui tokens in your wallet.",
+        "Earn 10% interest per annum based on holdings."
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.gcash.com/promos",
+      "source_name": "GCash Promos",
+      "is_online": true
+    },
+    {
+      "id": "936790b8d333",
+      "merchant": "Globe Telecom",
+      "headline": "Win P10,000 GCash credits in raffle",
+      "badge": "₱10,000 GCASH",
+      "category": "Tech",
+      "issuers": [
+        "gcash"
+      ],
+      "eligible_cards": "GCash account users",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Globe Prepaid users only",
+      "mechanics": [
+        "Open your GCash app and go to Promos.",
+        "Select the Globe Prepaid Holiday Raffle promo.",
+        "Perform qualifying transactions using GCash."
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.gcash.com/promos",
+      "source_name": "GCash Promos",
+      "is_online": true
+    },
+    {
+      "id": "3afaff1d884b",
+      "merchant": "Maya",
+      "headline": "10% cashback on mobile load Mon-Wed",
+      "badge": "10% CASHBACK",
+      "category": "Shopping",
+      "issuers": [
+        "maya"
+      ],
+      "eligible_cards": "Maya app users",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid every Monday to Wednesday",
+      "mechanics": [
+        "Open the Maya app and tap Load.",
+        "Buy mobile load from Monday to Wednesday.",
+        "Get 10% cashback credited to your account."
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.maya.ph/deals",
+      "source_name": "Maya Deals",
+      "is_online": true
+    },
+    {
+      "id": "9cf6b251bab6",
+      "merchant": "Razer Gold",
+      "headline": "Get 10% Bonus Gold with Maya Visa",
+      "badge": "10% BONUS",
+      "category": "Tech",
+      "issuers": [
+        "maya"
+      ],
+      "eligible_cards": "Maya Visa Card",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Top up on Razer Gold required",
+      "mechanics": [
+        "Go to the Razer Gold top-up platform.",
+        "Enter your details and select Maya Visa Card as payment.",
+        "Complete transaction to receive bonus gold."
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.maya.ph/deals",
+      "source_name": "Maya Deals",
+      "is_online": true
+    },
+    {
+      "id": "af6caea9d6cb",
+      "merchant": "Apple",
+      "headline": "Enjoy 0% interest up to 24 months with GGives",
+      "badge": "0% 24 MOS",
+      "category": "Tech",
+      "issuers": [
+        "gcash"
+      ],
+      "eligible_cards": "GGives activated accounts",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "For Apple products purchased in-store",
+      "mechanics": [
+        "Visit any participating Apple reseller store.",
+        "Choose GGives as your payment method at checkout.",
+        "Select up to 24 months 0% interest installment plan."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": true,
+      "source_url": "https://www.gcash.com/promos",
+      "source_name": "GCash Promos",
+      "is_online": true
+    },
+    {
+      "id": "bcb175de9b25",
+      "merchant": "Robinsons Department Store",
+      "headline": "5% Cashback at Robinsons Department Store",
+      "badge": "5% BACK",
+      "category": "Shopping",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "The Metro Ayala",
+      "city": "Cebu City",
+      "latitude": 10.3185,
+      "longitude": 123.9049,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "Min spend applies",
+      "catch_note": "Terms and conditions apply",
+      "mechanics": [
+        "Shop at Robinsons Department Store.",
+        "Present your RCBC Credit Card upon payment.",
+        "Enjoy festive cashback on your purchases."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": true,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "5a4aa9b32643",
+      "merchant": "Waterfront Hotels",
+      "headline": "Exclusive stay and dining deals",
+      "badge": "UP TO 40% OFF",
+      "category": "Travel",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "RCBC JCB Credit Card",
+      "mall_hub": "Cebu City & Mandaue (various)",
+      "city": "Cebu City / Mandaue",
+      "latitude": null,
+      "longitude": null,
+      "branches": [
+        "Waterfront Cebu City Hotel & Casino"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Reservation required",
+      "mechanics": [
+        "Book a stay or dine at Waterfront Hotels using your RCBC JCB Credit Card.",
+        "Mention the promo upon reservation or ordering.",
+        "Pay with your eligible RCBC JCB card to enjoy discounts."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": true,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "b0efcb9e5c4d",
+      "merchant": "Old Navy",
+      "headline": "Old Navy Promo",
+      "badge": "45% OFF",
+      "category": "Shopping",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Credit and Debit Card",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Regular priced items only",
+      "mechanics": [
+        "Shop at Old Navy",
+        "Choose regular-priced items",
+        "Charge to your BPI Credit or Debit Card"
+      ],
+      "expiry_date": "2027-02-28",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "a0bd91fd8b5d",
+      "merchant": "IDIM DIY Bakery",
+      "headline": "IDIM DIY Bakery Promo",
+      "badge": "25% OFF",
+      "category": "Dining",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Card",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for DIY cakes and pastries",
+      "mechanics": [
+        "Book a DIY session or select ready-made cakes",
+        "Present your BPI Card at payment",
+        "Enjoy the discount upon checkout"
+      ],
+      "expiry_date": "2027-04-30",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "9bdc01c9ec29",
+      "merchant": "Unioil",
+      "headline": "Save up to Php 4.00 per liter at Unioil",
+      "badge": "₱4/L OFF",
+      "category": "Fuel",
+      "issuers": [
+        "eastwest"
+      ],
+      "eligible_cards": "EastWest credit cards",
+      "mall_hub": "Shell Cebu / Mandaue",
+      "city": "Cebu / Mandaue",
+      "latitude": 10.3282,
+      "longitude": 123.9154,
+      "branches": [
+        "Cebu City",
+        "Mandaue City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid at participating branches",
+      "mechanics": [
+        "Visit participating Unioil stations in Cebu and Mandaue.",
+        "Inform station personnel that you will pay using your EastWest credit card.",
+        "Avail of the fuel discount upon settling your transaction."
+      ],
+      "expiry_date": "2027-12-31",
+      "expiry_stated": true,
+      "is_high_value": true,
+      "source_url": "https://www.eastwestbanker.com/promos",
+      "source_name": "EastWest Bank Promos",
+      "is_online": false
+    },
+    {
+      "id": "ea83109c29f8",
+      "merchant": "BLIMS Fine Furniture",
+      "headline": "BLIMS Promo",
+      "badge": "10% OFF",
+      "category": "Shopping",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Credit or Debit Card",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Select items only",
+      "mechanics": [
+        "Visit BLIMS showroom",
+        "Choose select regular-priced items",
+        "Pay using your BPI Credit or Debit Card"
+      ],
+      "expiry_date": "2026-12-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "ec9b52c167fa",
+      "merchant": "Brique Modern Kitchen",
+      "headline": "Brique Modern Kitchen Promo",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Card",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Dine-in only",
+      "mechanics": [
+        "Inform server of BPI Card usage",
+        "Order participating menu items",
+        "Pay with your BPI Card"
+      ],
+      "expiry_date": "2026-12-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "bb702d9fc10b",
+      "merchant": "Edamama",
+      "headline": "Rewards for every Mama’s cart",
+      "badge": "₱100 CASHBACK",
+      "category": "Shopee",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "VYBE app via QR Ph",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "Min ₱1,000",
+      "catch_note": "Online purchase via VYBE QR Ph",
+      "mechanics": [
+        "Shop on Edamama online platform",
+        "Check out with a minimum spend of Php 1,000",
+        "Pay via QR Ph using VYBE"
+      ],
+      "expiry_date": "2026-12-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": true
+    },
+    {
+      "id": "3fb132147f4b",
+      "merchant": "Highlands Coffee",
+      "headline": "Highlands Coffee Promo",
+      "badge": "25% OFF",
+      "category": "Dining",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI digital/card payment",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu",
+        "SM City Cebu"
+      ],
+      "min_spend": "Min ₱500",
+      "catch_note": "Regular priced orders only",
+      "mechanics": [
+        "Order regular-priced items at Highlands Coffee",
+        "Reach minimum spend of P500",
+        "Pay using eligible BPI payment channel"
+      ],
+      "expiry_date": "2027-01-29",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "8c461ae95f20",
+      "merchant": "Maya",
+      "headline": "Get ₱10 cashback on up to 3 bills",
+      "badge": "₱10 CASHBACK",
+      "category": "Shopping",
+      "issuers": [
+        "maya"
+      ],
+      "eligible_cards": "Maya app users",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for up to 3 bill payments",
+      "mechanics": [
+        "Go to Bills in your Maya app.",
+        "Pay your preferred biller using Maya.",
+        "Receive your cashback upon successful payment."
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.maya.ph/deals",
+      "source_name": "Maya Deals",
+      "is_online": true
+    },
+    {
+      "id": "20088e598874",
+      "merchant": "SM Store, UNIQLO, Watsons/LOOK",
+      "headline": "3% Cashback at SM, UNIQLO, Watsons",
+      "badge": "3% BACK",
+      "category": "Shopping",
+      "issuers": [
+        "maribank"
+      ],
+      "eligible_cards": "Physical MariBank Card",
+      "mall_hub": "SM City Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3116,
+      "longitude": 123.9182,
+      "branches": [
+        "SM City Cebu",
+        "SM Seaside City Cebu",
+        "SM J Mall",
+        "Ayala Center Cebu",
+        "Ayala Malls Central Bloc"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "₱500 monthly cap per brand",
+      "mechanics": [
+        "Order and use your physical MariBank Card",
+        "Shop at SM Store, UNIQLO, or Watsons/LOOK branches in Cebu",
+        "Earn 3% cashback capped at ₱500 per month per brand"
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://tipidnation.com/maribank",
+      "source_name": "MariBank PH Promos",
+      "is_online": false
+    },
+    {
+      "id": "fe2284ce2129",
+      "merchant": "Western Appliance",
+      "headline": "Western Appliance FlexipayZero",
+      "badge": "0% 6 MOS",
+      "category": "Tech",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Credit Card",
+      "mall_hub": "SM City Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3116,
+      "longitude": 123.9182,
+      "branches": [
+        "SM City Cebu",
+        "SM Seaside City Cebu"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Installment terms apply",
+      "mechanics": [
+        "Visit participating Western Appliance branches",
+        "Select eligible appliances for purchase",
+        "Charge to your BPI Credit Card"
+      ],
+      "expiry_date": "2027-01-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "a35292328e26",
+      "merchant": "Brique Modern Kitchen",
+      "headline": "10% OFF at Brique Modern Kitchen",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Brique Modern Kitchen in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "7c66f6e869c8",
+      "merchant": "Chika-Chon",
+      "headline": "10% OFF at Chika-Chon",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Chika-Chon in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "3e48aeabf96c",
+      "merchant": "Chika-an Cebuano Kitchen",
+      "headline": "10% OFF at Chika-an Cebuano Kitchen",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Chika-an Cebuano Kitchen in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "bd49692ef005",
+      "merchant": "Da-In Korean Restaurant",
+      "headline": "10% OFF at Da-In Korean Restaurant",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Da-In Korean Restaurant in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "08bbafc3bb1b",
+      "merchant": "Foodlab by Creative Cuisine Group",
+      "headline": "10% OFF at Foodlab by Creative Cuisine Group",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Foodlab in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "a759529f3e74",
+      "merchant": "Loca Kitchen + Cafe",
+      "headline": "10% OFF at Loca Kitchen + Cafe",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Loca Kitchen + Cafe in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "7de203687c63",
+      "merchant": "Parola Seaview Restaurant",
+      "headline": "10% OFF at Parola Seaview Restaurant",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Parola Seaview Restaurant in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "a345352987b3",
+      "merchant": "SM Store",
+      "headline": "0% Installment & BNPL at SM Store",
+      "badge": "0% 6 MOS",
+      "category": "Shopping",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "SM City Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3116,
+      "longitude": 123.9182,
+      "branches": [
+        "SM City Cebu",
+        "SM Seaside City Cebu",
+        "SM J Mall"
+      ],
+      "min_spend": "Min spend applies",
+      "catch_note": "Subject to minimum installment requirements",
+      "mechanics": [
+        "Shop at any SM Store branch in Cebu.",
+        "Choose 0% Installment up to 6 months at the payment counter.",
+        "Charge your transaction to your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "bbf69647439b",
+      "merchant": "Sutukil by the bay",
+      "headline": "10% OFF at Sutukil by the bay",
+      "badge": "10% OFF",
+      "category": "Dining",
+      "issuers": [
+        "rcbc"
+      ],
+      "eligible_cards": "All RCBC Credit Cards",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Cebu City"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Valid for dine-in and takeout",
+      "mechanics": [
+        "Visit Sutukil by the bay in Cebu.",
+        "Inform the server of your RCBC promo eligibility.",
+        "Pay using your RCBC Credit Card."
+      ],
+      "expiry_date": "2027-02-13",
+      "expiry_stated": false,
+      "is_high_value": false,
+      "source_url": "https://rcbccredit.com/promos",
+      "source_name": "RCBC Credit Promos",
+      "is_online": false
+    },
+    {
+      "id": "9e50a894cc7b",
+      "merchant": "Metro Retail Stores",
+      "headline": "Metro Retail Stores’ Wish Upon a Car",
+      "badge": "RAFFLE",
+      "category": "Shopping",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Credit or Debit Card",
+      "mall_hub": "The Metro Ayala",
+      "city": "Cebu City",
+      "latitude": 10.3185,
+      "longitude": 123.9049,
+      "branches": [
+        "The Metro Ayala",
+        "Pacific Mall Mandaue"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Per promo mechanics",
+      "mechanics": [
+        "Shop at Metro Department Store or Supermarket",
+        "Use your BPI Credit or Debit Card for payment",
+        "Register transaction for raffle entry"
+      ],
+      "expiry_date": "2027-02-14",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "bb2ba8694376",
+      "merchant": "Jewelmer",
+      "headline": "Jewelmer Promo",
+      "badge": "5% OFF",
+      "category": "Shopping",
+      "issuers": [
+        "bpi"
+      ],
+      "eligible_cards": "BPI Credit or Debit Card",
+      "mall_hub": "Ayala Center Cebu",
+      "city": "Cebu City",
+      "latitude": 10.3181,
+      "longitude": 123.9058,
+      "branches": [
+        "Ayala Center Cebu"
+      ],
+      "min_spend": "Min ₱150,000",
+      "catch_note": "Minimum spend required",
+      "mechanics": [
+        "Visit Jewelmer boutique",
+        "Select fine jewelry items",
+        "Pay using your BPI Credit or Debit Card"
+      ],
+      "expiry_date": "2027-02-28",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.bpi.com.ph/personal/rewards-and-promotions/promos",
+      "source_name": "BPI Credit Card Promos",
+      "is_online": false
+    },
+    {
+      "id": "d0f072700096",
+      "merchant": "GLoan",
+      "headline": "Refer new GLoan users and earn rewards",
+      "badge": "CASHBACK",
+      "category": "Tech",
+      "issuers": [
+        "gcash"
+      ],
+      "eligible_cards": "GLoan active users",
+      "mall_hub": "Online / Shopee App",
+      "city": "Nationwide",
+      "latitude": 10.3157,
+      "longitude": 123.8854,
+      "branches": [
+        "Online"
+      ],
+      "min_spend": "No min spend",
+      "catch_note": "Subject to referral terms",
+      "mechanics": [
+        "Go to the GLoan dashboard in your GCash app.",
+        "Share your unique referral link to new users.",
+        "Earn rewards once your referral is successful."
+      ],
+      "expiry_date": "2027-03-31",
+      "expiry_stated": true,
+      "is_high_value": false,
+      "source_url": "https://www.gcash.com/promos",
+      "source_name": "GCash Promos",
+      "is_online": true
+    }
+  ]
+}

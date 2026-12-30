@@ -1,0 +1,15 @@
+{
+  "name": "PerkRadar Cebu",
+  "short_name": "PerkRadar",
+  "description": "Card and e-wallet deals in Cebu City and Mandaue, filtered to the banks you use.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "theme_color": "#10B981",
+  "background_color": "#10B981",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
